@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "6371",
+      "firstName": "anjali",
+      "lastName": "kumari",
+      "phone": "1234567890",
+      "email": "qwe@gmail.com"
+    },
+    {
+      "id": "949a",
+      "firstName": "Anisha",
+      "lastName": "Kumari",
+      "phone": "0987088517",
+      "email": "anisha.2024ec1107@kiet.edu"
+    }
+  ]
+}
