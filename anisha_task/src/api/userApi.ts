@@ -3,7 +3,7 @@ import type { User } from "../types/User";
 
 
 const api = axios.create({
-baseURL: "http://localhost:3001/users",
+baseURL: "https://6987a9718bacd1d773edf1e6.mockapi.io/users",
 headers: { "Content-Type": "application/json" }
 });
 
